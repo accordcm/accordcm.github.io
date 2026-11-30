@@ -16,16 +16,6 @@
           "lang": "ds",
           "ext": ""
         },	
-		{
-        "key": "最大点播",
-        "name": "最大点播",
-        "type": 4,
-        "api": "http://zuidazy.me/api.php/provide/vod",
-        "searchable": 1,
-        "filterable": 1,
-        "quickSearch": 1,
-        "ext": ""
-       },
         {
         "key": "独播库",
         "name": "獨播庫_1",
@@ -220,6 +210,16 @@
             "filterable": 1,
             "playerType": 2
         },
+		{
+        "key": "最大点播",
+        "name": "最大点播",
+        "type": 4,
+        "api": "http://zuidazy.me/api.php/provide/vod",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },
 	    {
          "key": "ruyi",
          "name": "如意资源",
