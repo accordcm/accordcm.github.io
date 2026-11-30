@@ -27,20 +27,10 @@
         "ext": ""
        },
 		{
-        "key": "無水印資源",
-        "name": "無水印資源",
+        "key": "饭团影视",
+        "name": "饭团影视",
         "type": 4,
-        "api": "https://api.wsyzy.net/api.php/provide/vod",
-        "searchable": 1,
-        "filterable": 1,
-        "quickSearch": 1,
-        "ext": ""
-       },
-		{
-        "key": "歐樂",
-        "name": "歐樂",
-        "type": 4,
-        "api": "https://raw.githubusercontent.com/m3u8playlist/dp/master/iplayr/olevod.json",
+        "api": "https://www.fantuan.tv/api.php/provide/vod/",
         "searchable": 1,
         "filterable": 1,
         "quickSearch": 1,
