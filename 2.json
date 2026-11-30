@@ -17,40 +17,20 @@
           "ext": ""
         },	
 		{
-        "key": "索尼资源",
-        "name": "索尼资源",
+        "key": "最大点播",
+        "name": "最大点播",
         "type": 4,
-        "api": "https://suoniapi.com/api.php/provide/vod",
+        "api": "http://zuidazy.me/api.php/provide/vod,
         "searchable": 1,
         "filterable": 1,
         "quickSearch": 1,
         "ext": ""
        },
 		{
-        "key": "非凡资源",
-        "name": "非凡资源",
+        "key": "电影天堂",
+        "name": "电影天堂",
         "type": 4,
-        "api": "https://cj.ffzyapi.com/api.php/provide/vod",
-        "searchable": 1,
-        "filterable": 1,
-        "quickSearch": 1,
-        "ext": ""
-       },
-		{
-        "key": "豆瓣资源",
-        "name": "豆瓣资源",
-        "type": 4,
-        "api": "https://caiji.dbzy.tv/api.php/provide/vod",
-        "searchable": 1,
-        "filterable": 1,
-        "quickSearch": 1,
-        "ext": ""
-       },
-		{
-        "key": "量子资源",
-        "name": "量子资源",
-        "type": 4,
-        "api": "https://cj.lziapi.com/api.php/provide/vod",
+        "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
         "searchable": 1,
         "filterable": 1,
         "quickSearch": 1,
