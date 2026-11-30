@@ -26,16 +26,6 @@
         "quickSearch": 1,
         "ext": ""
        },
-		{
-        "key": "饭团影视",
-        "name": "饭团影视",
-        "type": 4,
-        "api": "https://www.fantuan.tv/api.php/provide/vod/",
-        "searchable": 1,
-        "filterable": 1,
-        "quickSearch": 1,
-        "ext": ""
-       },
         {
         "key": "独播库",
         "name": "獨播庫_1",
@@ -45,8 +35,7 @@
         "filterable": 1,
         "quickSearch": 1,
         "ext": ""
-       },
-    
+       },    
        {
         "key": "猎手APP",
         "name": "猎手|APP",
@@ -69,7 +58,7 @@
          "name": "🍀 暴风",
          "type": 1,
          "api": "https://app.bfzyapi.com/api.php/provide/vod",
-         "searchable": 1,
+		 "searchable": 1,
          "quickSearch": 1,
           "filterable": 1
        },
