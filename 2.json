@@ -27,10 +27,20 @@
         "ext": ""
        },
 		{
-        "key": "电影天堂",
-        "name": "电影天堂",
+        "key": "無水印資源",
+        "name": "無水印資源",
         "type": 4,
-        "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+        "api": "https://api.wsyzy.net/api.php/provide/vod",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },
+		{
+        "key": "歐樂",
+        "name": "歐樂",
+        "type": 4,
+        "api": "https://raw.githubusercontent.com/m3u8playlist/dp/master/iplayr/olevod.json",
         "searchable": 1,
         "filterable": 1,
         "quickSearch": 1,
