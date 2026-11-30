@@ -16,6 +16,26 @@
           "lang": "ds",
           "ext": ""
         },	
+		{
+        "key": "CK资源",
+        "name": "CK资源",
+        "type": 4,
+        "api": "https://ckzy.me/api.php/provide/vod",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },
+		{
+        "key": "牛牛点播",
+        "name": "牛牛点播",
+        "type": 4,
+        "api": "https://api.niuniuzy.me/api.php/provide/vod",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },
         {
         "key": "独播库",
         "name": "獨播庫_1",
