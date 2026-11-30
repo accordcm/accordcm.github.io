@@ -17,20 +17,40 @@
           "ext": ""
         },	
 		{
-        "key": "CK资源",
-        "name": "CK资源",
+        "key": "索尼资源",
+        "name": "索尼资源",
         "type": 4,
-        "api": "https://ckzy.me/api.php/provide/vod",
+        "api": "https://suoniapi.com/api.php/provide/vod",
         "searchable": 1,
         "filterable": 1,
         "quickSearch": 1,
         "ext": ""
        },
 		{
-        "key": "牛牛点播",
-        "name": "牛牛点播",
+        "key": "非凡资源",
+        "name": "非凡资源",
         "type": 4,
-        "api": "https://api.niuniuzy.me/api.php/provide/vod",
+        "api": "https://cj.ffzyapi.com/api.php/provide/vod",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },
+		{
+        "key": "豆瓣资源",
+        "name": "豆瓣资源",
+        "type": 4,
+        "api": "https://caiji.dbzy.tv/api.php/provide/vod",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },
+		{
+        "key": "量子资源",
+        "name": "量子资源",
+        "type": 4,
+        "api": "https://cj.lziapi.com/api.php/provide/vod",
         "searchable": 1,
         "filterable": 1,
         "quickSearch": 1,
