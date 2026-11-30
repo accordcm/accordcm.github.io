@@ -16,9 +16,21 @@
           "lang": "ds",
           "ext": ""
         },	
+	   {
+         "key": "hipy_py_爱瓜APP",
+         "name": "爱瓜APP(hipy)",
+         "type": 4,
+         "api": "http://192.129.140.23:5757/api/爱瓜APP?do=py&pwd=dzyyds",
+         "searchable": 1,
+         "filterable": 1,
+         "quickSearch": 1,
+         "title": "爱瓜APP",
+         "lang": "hipy",
+         "ext": ""
+        },
         {
         "key": "独播库",
-        "name": "獨播庫_1",
+        "name": "獨播庫",
         "type": 4,
         "api": "http://192.129.140.23:5757/api/独播库?do=py&pwd=dzyyds",
         "searchable": 1,
