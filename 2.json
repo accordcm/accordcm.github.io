@@ -16,18 +16,6 @@
           "lang": "ds",
           "ext": ""
         },	
-	   {
-         "key": "hipy_py_爱瓜APP",
-         "name": "爱瓜APP(hipy)",
-         "type": 4,
-         "api": "http://192.129.140.23:5757/api/爱瓜APP?do=py&pwd=dzyyds",
-         "searchable": 1,
-         "filterable": 1,
-         "quickSearch": 1,
-         "title": "爱瓜APP",
-         "lang": "hipy",
-         "ext": ""
-        },
         {
         "key": "独播库",
         "name": "獨播庫",
@@ -57,13 +45,21 @@
         },
 		{
          "key": "baofeng2",
-         "name": "🍀 暴风",
+         "name": "🍀暴风_1",
          "type": 1,
          "api": "https://app.bfzyapi.com/api.php/provide/vod",
 		 "searchable": 1,
          "quickSearch": 1,
           "filterable": 1
        },
+		{
+			"key": "暴風",
+			"name": "暴風采集",
+			"type": 1,
+			"api": "https://bfzyapi.com/api.php/provide/vod/",
+			"searchable": 1,
+			"changeable": 1
+		},
 	   {
           "key": "feifan",
           "name": "非凡资源",
@@ -95,15 +91,7 @@
           "searchable": 1,
           "quickSearch": 1,
           "filterable": 1
-        },
-		{
-			"key": "暴風",
-			"name": "暴風|采集",
-			"type": 1,
-			"api": "https://bfzyapi.com/api.php/provide/vod/",
-			"searchable": 1,
-			"changeable": 1
-		},
+        },		
 		{
            "key": "荐片",
            "name": "荐片|DS",
@@ -190,7 +178,7 @@
         },
         {
             "key": "哔哩直播",
-            "name": "哔哩｜直播",
+            "name": "哔哩直播",
             "type": 3,
             "api": "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/哔哩直播.py"
         },
@@ -243,7 +231,7 @@
        },
 		{
          "key": "php_天涯影视",
-         "name": "天涯影视(CMS)",
+         "name": "天涯影视",
          "type": 1,
          "api": "https://tyyszy.com/api.php/provide/vod/from/tym3u8/",
          "searchable": 1,
