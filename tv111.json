@@ -189,14 +189,12 @@ http://211.23.95.147:18881/live/dtv5_h265.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=530
 http://74.91.26.218:82/live/pts.m3u8
 #EXTINF:-1 tvg-id="daai_twn" tvg-name="大爱1台" group-title="台湾",大爱1台
-http://xsmt.ccwu.cc/xsmt/smt.php?id=550
 http://211.23.95.147:18881/live/dtv23_h265.ts
-p3p://focus169.org:35351/6425225a0002859cea67b1ff6aaf6db6
 http://caonima.898757.xyz/l/5a-A8KRrPA0cV5ibObhiP5C_L8Ergm4XF5D-I1KfS-miABWhT2c3GM5jlSk_hMKm/index.m3u8
+http://xsmt.ccwu.cc/xsmt/smt.php?id=550
 #EXTINF:-1 tvg-id="daai2_twn" tvg-name="大爱2台" group-title="台湾",大爱2台
-http://xsmt.ccwu.cc/xsmt/smt.php?id=508
 http://caonima.898757.xyz/l/xNg-nI1rjN-5pOuI5dqrIT2X-awWvAdc_y_kDCPw8--2zTyTjTykuFPk9dnHTNcf/index.m3u8
-p3p://focus169.org:35351/64252264000022beea67d87308e9122e
+http://xsmt.ccwu.cc/xsmt/smt.php?id=508
 #EXTINF:-1 tvg-id="badafirst" tvg-name="八大第一 " group-title="台湾",八大第一
 http://211.23.95.147:18881/live/27_h265.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=752
@@ -204,15 +202,13 @@ http://125.227.210.55:1085/VideoInput/play.ts
 http://192.129.226.68:5678/live/stream-ac3627ac-e76c-4c9b-93e2-b119b6e1b545/index.m3u8?u=admin&p=b4ecdc05919ccd04725c646d3f1a696e91638cf8ac5bea11c2715c0b81e16970
 #EXTINF:-1 tvg-id="badazhonghe" tvg-name="八大综合 " group-title="台湾",八大综合
 http://211.23.95.147:18881/live/28_h265.ts
-http://xsmt.ccwu.cc/xsmt/smt.php?id=754
 mitv://135.148.104.228:19806/d38a413855f3449b8891e4f8e259ebe2
-p3p://focus169.org:35351/68ce818f000929b2409adcf212b2737f
+http://xsmt.ccwu.cc/xsmt/smt.php?id=754
 #EXTINF:-1 tvg-id="badazhonghe" tvg-name="八大綜藝台 " group-title="台湾",八大綜藝
 http://caonima.898757.xyz/l/0WSlxM9zuxmo7jQ-t4Y7Nz0p1Uhv2OwTVSQDYpy2vaL9Hf88brfJvZYJSrNFUU6I/index.m3u8
 http://106.107.242.250:5050/4gtv-4gtv039/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="八大娛樂台" tvg-name="八大娛樂台"  group-title="台湾",八大娛樂
 mitv://147.135.39.171:9906/69761bda00023c029386316315e17e92
-p3p://focus169.org:35351/68ce80f6000bb435409887ef4f3461a8
 #EXTINF:-1 tvg-id="hbohd_twn" tvg-name="HBO_HD" group-title="台湾",HBO_HD
 http://211.23.95.147:18881/live/65_h265.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=898
