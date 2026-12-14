@@ -191,9 +191,11 @@ http://74.91.26.218:82/live/pts.m3u8
 #EXTINF:-1 tvg-id="daai_twn" tvg-name="大爱1台" group-title="台湾",大爱1台
 http://211.23.95.147:18881/live/dtv23_h265.ts
 http://caonima.898757.xyz/l/5a-A8KRrPA0cV5ibObhiP5C_L8Ergm4XF5D-I1KfS-miABWhT2c3GM5jlSk_hMKm/index.m3u8
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=60&s=5
 http://xsmt.ccwu.cc/xsmt/smt.php?id=550
 #EXTINF:-1 tvg-id="daai2_twn" tvg-name="大爱2台" group-title="台湾",大爱2台
 http://caonima.898757.xyz/l/xNg-nI1rjN-5pOuI5dqrIT2X-awWvAdc_y_kDCPw8--2zTyTjTykuFPk9dnHTNcf/index.m3u8
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=61&s=5
 http://xsmt.ccwu.cc/xsmt/smt.php?id=508
 #EXTINF:-1 tvg-id="badafirst" tvg-name="八大第一 " group-title="台湾",八大第一
 http://211.23.95.147:18881/live/27_h265.ts
@@ -218,6 +220,10 @@ http://125.227.210.55:3013/VideoInput/play.ts
 #EXTINF:-1 tvg-id="hollywoodmovies_twn" tvg-name="Hollywood" group-title="台湾",Hollywood
 http://211.23.95.147:18881/live/68_h265.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=278
+#EXTINF:-1 tvg-id="Nowmovie" tvg-name="Now星影" group-title="台湾",Now星影
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=2
+#EXTINF:-1 tvg-id="Nowmovie" tvg-name="Now爆谷" group-title="台湾",Now爆谷
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=2
 #EXTINF:-1 tvg-id="ettvmovie" tvg-name="东森电影" group-title="台湾",东森电影
 http://125.227.210.55:3052/VideoInput/play.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=924
@@ -326,10 +332,12 @@ http://106.107.242.250:5050/litv-xinchuang13/index.m3u8?token=WvSW48IkY5WNaBmB0S
 http://caonima.898757.xyz/l/oQxAOOos3J-lyOaCb54fNPsSB4pfOVTaD5zoOPFqZFNOPL_lyWCcf-hXLlfX_H9i/index.m3u8
 http://iptv.4666888.xyz/iptv2A.php?id=49
 #EXTINF:-1 tvg-id="車迷TV" tvg-name="車迷TV"  group-title="台湾",車迷 TV
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=32&s=5
 http://caonima.898757.xyz/l/-NWQW7ayMk348tOiw18G2u-sJ2F24WGGA4Z4OHu3_832sblLnm74Pi8em2shburZ/index.m3u8
 http://106.107.242.250:5050/4gtv-live201/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="金光布袋戲" tvg-name="金光布袋戲"  group-title="台湾",金光布袋戲
 http://iptv.4666888.xyz/iptv2A.php?id=49
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=5
 http://caonima.898757.xyz/l/LUZfpD5XkbREN620cwPu9yYLQXTq0iJy6PDy7RV3d_uUbK1UkS_ajJsLNJEEhAhq/index.m3u8
 #EXTINF:-1 tvg-id="dazn1_twn" tvg-name="DAZN 1" group-title="台湾",DAZN 1
 rtmp://f13h.mine.nu/sat/tv731
@@ -341,7 +349,7 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2870
 http://211.23.95.147:18881/live/74_h265.ts
 #EXTINF:-1 tvg-id="豬哥亮歌廳秀" tvg-name="豬哥亮歌廳秀" group-title="台湾",豬哥亮歌廳秀
 http://caonima.898757.xyz/l/fKium5i380uGYHBaTCh_d1ql7pjAFQGjI1p2yQIYM2gbnv-bzV6dsSr_sOX_-2-W/index.m3u8
-http://106.107.242.250:5050/4gtv-4gtv006/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
+http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=5
 #EXTINF:-1 tvg-id="dongs" tvg-name="東森購物1台" group-title="台湾",東森購物一台
 mitv://147.135.39.171:9906/69ea1d7400049ba77071893b70c416ec
 http://caonima.898757.xyz/l/S0HnorM0mavkH6i1Keryh04dl8rtI7GR1evggohykysD92Rd1h_YSitaST0VkXdM/index.m3u8
@@ -369,29 +377,39 @@ https://huyazhibo.de5.net/?id=26355857
 https://isus.cc/php/huya.php?id=11352907
 #EXTINF:-1 tvg-id="喜劇片系列" tvg-name="喜劇片系列" group-title="輪播專區",喜劇片系列
 https://huyazhibo.de5.net/?id=11602044
+https://live.ottiptv.cc/huya/11602058
 https://yg.ygbox.de5.net/huya.php?id=11352897
 https://yg.ygbox.de5.net/huya.php?id=11352877
 #EXTINF:-1 tvg-id="熱門片系列" tvg-name="熱門片系列" group-title="輪播專區",熱門片系列
 https://yg.ygbox.de5.net/huya.php?id=23728651
+https://live.ottiptv.cc/huya/880261
 https://huyazhibo.de5.net/?id=880261
 #EXTINF:-1 tvg-id="動作片系列" tvg-name="動作片系列" group-title="輪播專區",動作片系列
 https://yg.ygbox.de5.net/huya.php?id=23863818
+https://live.ottiptv.cc/huya/10871113
 https://huyazhibo.de5.net/?id=10871113
 #EXTINF:-1 tvg-id="劉德華專場" tvg-name="劉德華專場" group-title="輪播專區",劉德華專場
 https://yg.ygbox.de5.net/huya.php?id=11342424
+https://live.ottiptv.cc/huya/11342424
 https://huyazhibo.de5.net/?id=11342424
+https://live.metshop.top/huya/11342424
 http://74.91.26.218:82/live/vlldh.m3u8
 #EXTINF:-1 tvg-id="古天樂系列" tvg-name="古天樂系列" group-title="輪播專區",古天樂系列
 https://yg.ygbox.de5.net/huya.php?id=29982675
+https://live.ottiptv.cc/huya/29982675
 https://huyazhibo.de5.net/?id=29982675
 https://isus.cc/php/huya.php?id=29982675
 #EXTINF:-1 tvg-id="周星馳專場" tvg-name="周星馳專場" group-title="輪播專區",周星馳專場
 http://74.91.26.218:82/live/vlzxc.m3u8
 https://yg.ygbox.de5.net/huya.php?id=11336587
+https://live.ottiptv.cc/huya/11336587
+http://192.151.150.154/live/lbzxc.m3u8
 https://isus.cc/php/huya.php?id=11336587
 http://198.204.228.26/live/lbzxc.m3u8
+http://192.151.150.154/live/hyzxc.m3u8
 #EXTINF:-1 tvg-id="競速專場" tvg-name="競速專場" group-title="輪播專區",競速專場
 https://yg.ygbox.de5.net/huya.php?id=11602051
+https://live.ottiptv.cc/huya/29982635
 https://huyazhibo.de5.net/?id=30145009
 #EXTINF:-1 tvg-id="韓劇系列" tvg-name="韓劇系列" group-title="輪播專區",韓劇系列
 https://yg.ygbox.de5.net/huya.php?id=26355838
@@ -401,12 +419,15 @@ https://yg.ygbox.de5.net/huya.php?id=20969127
 https://huyazhibo.de5.net/?id=21059618
 #EXTINF:-1 tvg-id="强森系列" tvg-name="强森系列" group-title="輪播專區",强森系列
 https://yg.ygbox.de5.net/huya.php?id=21059581
+https://live.metshop.top/huya/21059581
 http://cfss.cc/cdn/huya/21059581.flv
 #EXTINF:-1 tvg-id="硬漢系列" tvg-name="硬漢系列" group-title="輪播專區",硬漢系列
 https://yg.ygbox.de5.net/huya.php?id=29465873
+https://live.metshop.top/huya/21059588
 https://huyazhibo.de5.net/?id=23864973
 https://isus.cc/php/huya.php?id=21059588
 #EXTINF:-1 tvg-id="變形記專場" tvg-name="變形記專場" group-title="輪播專區",變形記專場
+https://live.ottiptv.cc/huya/23903164
 https://huyazhibo.de5.net/?id=23903164
 
 #EXTM3U
