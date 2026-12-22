@@ -172,8 +172,6 @@ http://125.227.210.55:4048/VideoInput/play.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=741
 http://211.23.95.147:18881/live/36_h265.ts
 http://192.129.226.68:19890/trams/741/playlist.m3u8?token=885252
-#EXTINF:-1 tvg-id="ctizhonghe" tvg-name="麥卡貝綜藝台 " group-title="台湾",麥卡貝綜藝台
-http://62.210.89.250:24696/?id=2d8fea623b92c393
 #EXTINF:-1 tvg-id="ettvzhonghe" tvg-name="東森超視" group-title="台湾",東森超視
 http://125.227.210.55:1087/VideoInput/play.ts
 rtmp://9svd1.mine.nu/sat/tv331
@@ -239,10 +237,6 @@ http://125.227.210.55:3013/VideoInput/play.ts
 #EXTINF:-1 tvg-id="hollywoodmovies_twn" tvg-name="Hollywood" group-title="台湾",Hollywood
 http://211.23.95.147:18881/live/68_h265.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=278
-#EXTINF:-1 tvg-id="Nowmovie" tvg-name="Now星影" group-title="台湾",Now星影
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=20&s=2
-#EXTINF:-1 tvg-id="Nowmovie" tvg-name="Now爆谷" group-title="台湾",Now爆谷
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=21&s=2
 #EXTINF:-1 tvg-id="ettvmovie" tvg-name="东森电影" group-title="台湾",东森电影
 http://125.227.210.55:3052/VideoInput/play.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=924
