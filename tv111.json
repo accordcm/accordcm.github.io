@@ -67,11 +67,8 @@ http://caonima.898757.xyz/l/ag4mWLZGOUYPN3EM_kwALOqfoacE-Hk0p6qiJi8lrVzImCmbRVjr
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=8&s=3
 #EXTINF:-1 tvg-id="discoverych_twn" tvg-name="discovery" group-title="台湾",discovery
 http://211.23.95.147:18881/live/19_h265.ts
-mitv://135.148.104.228:19806/0f335713906e4ad08676f4c2dbd8b9d5
-mitv://135.148.104.228:19806/06a65f0fe22243cc9ab0751f8219908a
-http://62.210.89.250:24696/?id=5e3115d5c621ec1a
-http://50.7.38.210:8072/discoverysc_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1002.m3u8
+http://50.7.38.210:8072/discoveryhd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2878
 #EXTINF:-1 tvg-id="animal_twn" tvg-name="動物星球" group-title="台湾",動物星球
 http://125.227.210.55:3054/VideoInput/play.ts
@@ -83,7 +80,9 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2937
 http://211.23.95.147:18881/live/21_h265.ts
 http://50.7.38.210:8072/tlc_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2055
-#EXTINF:-1 tvg-id="GN" tvg-name="国家地理" group-title="台湾",国家地理
+#EXTINF:-1 tvg-id="NatGeo" tvg-name="国家地理" group-title="台湾",国家地理
+http://50.7.38.210:8072/Natgeo/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+http://50.7.38.210:8072/natgeowild_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://50.7.38.210:8072/natgeohd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="ftvhd_taiwan" tvg-name="民视 HD" group-title="台湾",民视 HD
 http://125.227.210.55:8093/VideoInput/play.ts
