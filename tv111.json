@@ -79,9 +79,9 @@ http://50.7.38.210:8072/animalplanet_twn/playlist.m3u8?tid=mc2ccf10825296&ct=117
 http://211.23.95.147:18881/live/22_h265.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2937
 #EXTINF:-1 tvg-id="TLC_twn" tvg-name="TLC" group-title="台湾",TLC
-http://50.7.38.210:8072/tlc_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-http://211.23.95.147:18881/live/21_h265.ts
 http://125.227.210.55:4047/VideoInput/play.ts
+http://211.23.95.147:18881/live/21_h265.ts
+http://50.7.38.210:8072/tlc_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2055
 #EXTINF:-1 tvg-id="ftvhd_taiwan" tvg-name="民视 HD" group-title="台湾",民视 HD
 http://125.227.210.55:8093/VideoInput/play.ts
@@ -275,6 +275,7 @@ http://106.107.242.250:5050/litv-xinchuang11/index.m3u8?token=WvSW48IkY5WNaBmB0S
 #EXTINF:-1 tvg-id="民視旅遊台" tvg-name="民視旅遊台"  group-title="台湾",民視旅遊
 http://caonima.898757.xyz/l/7jYJxzSQRIJlI16zm3gUBOb0tyAfy3I1WK7Oi6vZeFfRuP6qLlhEGoadGFut5ezy/index.m3u8
 #EXTINF:-1 tvg-id="亚洲旅游台" tvg-name="亚洲旅游台"  group-title="台湾",亚洲旅游台
+http://50.7.38.210:8072/asiatravel_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 mitv://147.135.39.171:9906/69aee849000862638929820b793d53ba
 http://caonima.898757.xyz/l/kKSuqapIqPesvI4MBQg8y1MFfeDAJpeiTv2NZ4ca4FgJPR5DY7uwpGCRjb4DkXNG/index.m3u8
 #EXTINF:-1 tvg-id="愛爾達娛樂台" tvg-name="愛爾達娛樂台" group-title="台湾",愛爾達娛樂
@@ -349,13 +350,14 @@ http://iptv.4666888.xyz/iptv2A.php?id=49
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=5
 http://caonima.898757.xyz/l/LUZfpD5XkbREN620cwPu9yYLQXTq0iJy6PDy7RV3d_uUbK1UkS_ajJsLNJEEhAhq/index.m3u8
 #EXTINF:-1 tvg-id="dazn1_twn" tvg-name="DAZN 1" group-title="台湾",DAZN 1
+http://50.7.38.210:8072/golfchannel_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+http://211.23.95.147:18881/live/73_h265.ts
 rtmp://f13h.mine.nu/sat/tv731
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2869
-http://211.23.95.147:18881/live/73_h265.ts
 #EXTINF:-1 tvg-id="dazn2_twn" tvg-name="DAZN 2" group-title="台湾",DAZN 2
 rtmp://f13h.mine.nu/sat/tv741
-http://xsmt.ccwu.cc/xsmt/smt.php?id=2870
 http://211.23.95.147:18881/live/74_h265.ts
+http://xsmt.ccwu.cc/xsmt/smt.php?id=2870
 #EXTINF:-1 tvg-id="豬哥亮歌廳秀" tvg-name="豬哥亮歌廳秀" group-title="台湾",豬哥亮歌廳秀
 http://caonima.898757.xyz/l/fKium5i380uGYHBaTCh_d1ql7pjAFQGjI1p2yQIYM2gbnv-bzV6dsSr_sOX_-2-W/index.m3u8
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=5
@@ -516,6 +518,7 @@ http://cdn6.163189.xyz/163189/fhzx
 
 #EXTM3U
 #EXTINF:-1 tvg-id="MOMO親子台" tvg-name="MOMO親子台" group-title="兒童卡通",MOMO親子
+http://50.7.38.210:8072/momo1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1007.m3u8
 http://caonima.898757.xyz/l/npe4q7YFE_2oDf6OzzqkONLW2oyhqEMgJXNcIRsUEAaqpzt9oTZPquVKangkN8Kx/index.m3u8
 #EXTINF:-1 tvg-id="yoyo_twn" tvg-name="東森幼幼 Yoyo TV" group-title="兒童卡通",東森幼幼 Yoyo TV
@@ -534,15 +537,17 @@ http://caonima.898757.xyz/l/mzj_g7rnC1GgCQRSRm4CsWCrocHR5-Sbt8G7sRLxlwDQqIN3j9oc
 #EXTINF:-1 tvg-id="尼克兒童頻道"  group-title="兒童卡通",尼克兒童頻道
 http://caonima.898757.xyz/l/Rl-yXsWbnreoxA03oYFGFwIkksx_McqYvw92DtSvnhPymQzczBA0SILQaPcDWjif/index.m3u8
 #EXTINF:-1 tvg-id="NICKJR."  group-title="兒童卡通",Nick Jr.
-http://xsmt.ccwu.cc/xsmt/smt.php?id=1986
+http://50.7.38.210:8072/Nickjr/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 mitv://135.148.104.228:19806/1d0be3213ddc485eabab8e20eb937031
+http://xsmt.ccwu.cc/xsmt/smt.php?id=1986
 #EXTINF:-1 tvg-id="lhkt01" tvg-name="龍華卡通" group-title="兒童卡通",龍華卡通
 https://cdn.qd.je/163189/lhkt
 http://106.107.242.250:5050/litv-xinchuang01/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="Cn" tvg-name="Cartoon Network" group-title="兒童卡通",Cartoon Network
 http://125.227.210.55:3027/VideoInput/play.ts
-http://xsmt.ccwu.cc/xsmt/smt.php?id=959
 http://125.227.210.55:8167/VideoInput/play.ts
+http://50.7.38.210:8072/Cn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+http://xsmt.ccwu.cc/xsmt/smt.php?id=959
 
 #EXTINF:-1 tvg-id="影迷數位電影台" tvg-name="影迷數位電影台"  group-title="電影频道",影迷數位電影台
 https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv011
@@ -589,9 +594,9 @@ http://211.23.95.147:18881/live/71_h265.ts
 http://23.237.104.106:8080/USA_CINEMAX/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="三立新聞INEWS" tvg-name="三立新聞INEWS"  group-title="新闻频道",三立iNEWS
-http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
 http://live.yiwo.uk:50002/index.m3u8?pid=iNEWS&sd=1080&proxy=false&token=yiwo
+http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 mitv://135.148.104.228:19806/90277240176c40e8aea37b3fee26c083
 #EXTINF:-1 tvg-id="ettvcaijing_twn" tvg-name="台視財經" group-title="新闻频道",台視財經
 http://125.227.210.55:3090/VideoInput/play.ts
@@ -599,6 +604,7 @@ http://211.23.95.147:18881/live/dtv16_h265.ts
 mitv://135.148.104.228:19806/4fd86ddb82a7415cab7c20df6573c197
 #EXTINF:-1 tvg-id="ettvcaijing_twn" tvg-name="東森財經" group-title="新闻频道",東森財經
 http://211.23.95.147:18881/live/57_h265.ts
+http://50.7.38.210:8072/ettvcaijing_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="ftvnew_taiwan" tvg-name="民視新聞" group-title="新闻频道",民視新聞
 http://211.23.95.147:18881/live/dtv9_h265.ts
 http://173.208.234.146/live/ftvnews.m3u8
