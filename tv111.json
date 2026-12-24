@@ -44,6 +44,7 @@ http://211.23.95.147:18881/live/86_h265.ts
 http://caonima.898757.xyz/l/ag3lMl9bkdz0M5KjCMEabcyNsB13MCWKt4Foere9LZHuYHJsYV2Xi_WY1k671SBs/index.m3u8
 #EXTINF:-1 tvg-id="niandainews_twn" tvg-name="年代新闻" group-title="台湾",年代新闻
 http://211.23.95.147:18881/live/50_h265.ts
+https://iptv.yang-1989.xyz/tw/gc25tx.m3u8
 http://50.7.38.210:8072/niandainews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://xsmt.ccwu.cc/xsmt/smt.php?id=825
 #EXTINF:-1 tvg-id="ctinews" tvg-name="中天新聞" group-title="台湾",中天新聞
@@ -294,16 +295,19 @@ http://192.129.226.68:5678/l/Fk8BeC8Vs-prQ7Fhs6yDB70Q9aXze3OfKlA8vOu2P_PPFUGgo4j
 rtmp://f13h.mine.nu/sat/md051
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2871
 #EXTINF:-1 tvg-d="eltasport2_twn" tvg-name="Elta體育2台" group-title="台湾",Elta體育2台
+https://iptv.yang-1989.xyz/tw/hfts58.m3u8
 http://50.7.38.210:8072/eltasport2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://192.129.226.68:5678/l/waV7Dpnd83pgYoJdgsylZeNAYivP7qRMWxqvccRSDA1D7DLL4sfIywyDAgJ026hH/index.m3u8
 http://xsmt.ccwu.cc/xsmt/smt.php?id=1541
 #EXTINF:-1 tvg-id="eltasport3_twn" tvg-name="Elta體育3台" group-title="台湾",Elta體育3台
+https://iptv.yang-1989.xyz/tw/w8xket.m3u8
 http://192.129.226.68:5678/l/FLNKFmsOHX_5K6eJ7cS_EdP0n9OHMaFAP4O-M6kL0O7znjnh0BvDihQ7okPsQJVL/index.m3u8
 http://50.7.38.210:8072/eltasport3_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 rtmp://f13h.mine.nu/sat/md041
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2578
 #EXTINF:-1 tvg-id="eltasport4_twn" tvg-name="Elta體育4台" group-title="台湾",Elta體育4台
 http://50.7.38.210:8072/natgeowild_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+https://iptv.yang-1989.xyz/tw/8a68ps.m3u8
 #EXTINF:-1 tvg-id="bosisport1_twn" tvg-name="博斯運動 1" group-title="台湾",博斯運動 1
 http://125.227.210.55:8173/VideoInput/play.ts
 http://50.7.38.210:8072/bosisport1_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
