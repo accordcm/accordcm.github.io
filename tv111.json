@@ -183,6 +183,7 @@ http://xsmt.ccwu.cc/xsmt/smt.php?id=2053
 #EXTINF:-1 tvg-id="ctv18_twn" tvg-name="公视 CTV" group-title="台湾",公视 CTV
 http://211.23.95.147:18881/live/dtv5_h265.ts
 http://125.227.210.55:3024/VideoInput/play.ts
+http://211.72.174.95:8116/0.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=530
 #EXTINF:-1 tvg-id="daai_twn" tvg-name="大爱1台" group-title="台湾",大爱1台
 http://211.23.95.147:18881/live/dtv23_h265.ts
@@ -591,6 +592,7 @@ mitv://135.148.104.228:19806/90277240176c40e8aea37b3fee26c083
 #EXTINF:-1 tvg-id="ettvcaijing_twn" tvg-name="台視財經" group-title="新闻频道",台視財經
 http://125.227.210.55:3090/VideoInput/play.ts
 http://211.23.95.147:18881/live/dtv16_h265.ts
+http://173.208.234.146/live/ttvcj.m3u8
 mitv://135.148.104.228:19806/4fd86ddb82a7415cab7c20df6573c197
 #EXTINF:-1 tvg-id="ettvcaijing_twn" tvg-name="東森財經" group-title="新闻频道",東森財經
 http://211.23.95.147:18881/live/57_h265.ts
