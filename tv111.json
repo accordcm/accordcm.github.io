@@ -1,6 +1,7 @@
 #EXTM3U x-tvg-url="https://material.1989.click/epg.xml.gz"
 #EXTINF
 #EXTINF:-1 tvg-id="ettvnews" tvg-name="東森新聞" group-title="台湾",東森新聞
+http://194.147.100.152/jsy/p3.php/?id=SMSKS6pFW2fZXYFIZCk-Sw&uid=l1.-h98r6n1XwuDpKenTFL37d9C9VhqErlsfU77jKLq8u8Bwx8Eqn8
 http://211.23.95.147:18881/live/51_h265.ts
 http://125.227.210.55:4046/VideoInput/play.ts
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1014.m3u8
@@ -142,6 +143,7 @@ http://125.227.210.55:3047/VideoInput/play.ts
 http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1018.m3u8
 #EXTINF:-1 tvg-id="TVBS精彩台" tvg-name="TVBS精彩台"  group-title="台湾",TVBS精彩台
+http://194.147.100.152/jsy/p3.php/?id=gEuK_C-54Lsc-hk8a4bXZA&uid=l1.-h98r6n1XwuDpKenTFL37d9C9VhqErlsfU77jKLq8u8Bwx8Eqn8
 http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
 http://106.107.242.250:5050/4gtv-4gtv067/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="ctient" tvg-name="中天娛樂" group-title="台湾",中天娛樂
@@ -246,11 +248,9 @@ http://211.23.95.147:18881/live/71_h265.ts
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1030.m3u8
 mitv://135.148.104.228:19806/9544f7f6ec82408aad24d292ac1a537a
 #EXTINF:-1 tvg-id="lunghuawestern_twn" tvg-name="龍華洋片" group-title="台湾",龍華洋片
-http://caonima.898757.xyz/l/lYBYt3p2l7YqVibI-kJDR031NRRS1hmZ6VrVqyYdPcGF-dTA6P2iqoVZ65F6uAvu/index.m3u8
-http://50.7.38.210:8072/lunghuawestern_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 https://cdn.qd.je/163189/lhyp
+http://50.7.38.210:8072/lunghuawestern_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="lunghuaxiju_twn" tvg-name="龍華戲劇台" group-title="台湾",龍華戲劇台
-http://live.yiwo.uk:50002/index.m3u8?pid=litv-xinchuang18&sd=1080&proxy=false&token=yiwo
 http://50.7.38.210:8072/lunghuaxiju_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 https://cdn.qd.je/163189/lhxj
 http://xsmt.ccwu.cc/xsmt/smt.php?id=811
@@ -259,13 +259,11 @@ https://cdn.qd.je/163189/lhjd
 http://50.7.38.210:8072/lunghuajingdian_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2079
 #EXTINF:-1 tvg-id="lunghuaidol_twn" tvg-name="龍華偶像" group-title="台湾",龍華偶像
-http://50.7.38.210:8072/lunghuaidol_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 https://cdn.qd.je/163189/lhox
 http://106.107.242.250:5050/litv-xinchuang12/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="lhrh01" tvg-name="龍華日韓台" group-title="台湾",龍華日韓台
 https://cdn.qd.je/163189/lhrh
-https://test.946985.filegear-sg.me/proxy/536c358ed43fefd6
-http://live.yiwo.uk:50002/index.m3u8?pid=litv-xinchuang11&sd=1080&proxy=false&token=yiwo
+http://194.147.100.152/jsy/p3.php/?id=YjPT4GLMvCREacNHET01Pg&uid=l1.-h98r6n1XwuDpKenTFL37d9C9VhqErlsfU77jKLq8u8Bwx8Eqn8
 http://106.107.242.250:5050/litv-xinchuang11/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="民視旅遊台" tvg-name="民視旅遊台"  group-title="台湾",民視旅遊
 http://caonima.898757.xyz/l/7jYJxzSQRIJlI16zm3gUBOb0tyAfy3I1WK7Oi6vZeFfRuP6qLlhEGoadGFut5ezy/index.m3u8
@@ -281,14 +279,14 @@ http://caonima.898757.xyz/l/x8bVv1k4q9WhtpTKr_M-ENHOK3PhNrJSLNAIlJXSyAZRiThGJk2-
 #EXTINF:-1 tvg-id="videolandsport" tvg-name="纬来体育台" group-title="台湾",纬来体育台
 http://125.227.210.55:1005/VideoInput/play.ts
 http://211.23.95.147:18881/live/72_h265.ts
+http://50.7.38.210:8072/videolandsport/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 rtmp://f13h.mine.nu:1935/sat/tv721
 rtmp://f13h.mine.nu/sat/tv721
-http://50.7.38.210:8072/videolandsport/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2051
 #EXTINF:-1 tvg-id="videolandmax" tvg-name="緯來育樂HD" group-title="台湾",緯來育樂HD
 http://211.23.95.147:18881/live/70_h265.ts
-rtmp://f13h.mine.nu/sat/tv701
 http://50.7.38.210:8072/videolandyule/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+rtmp://f13h.mine.nu/sat/tv701
 #EXTINF:-1 tvg-id="eltasport1_twn" tvg-name="Elta体育1台" group-title="台湾",Elta体育1台
 http://50.7.38.210:8072/eltasport_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://104.253.175.55:5678/live/stream-2823c1da-08b4-447f-b448-ec499a16ecda/index.m3u8?u=admin&p=395ef3304177969fe0b9e5d41502ad6f9e51141260c53b96746c2c30aa282c28
@@ -377,49 +375,48 @@ http://caonima.898757.xyz/l/Nndhskl7GnMSX-9sxyoMDWsdjR4xCLQleEV3xQ0VcVf8r185CwaG
 
 #EXTM3U x-tvg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz"
 #EXTINF:-1 tvg-id="穿越片系列" tvg-name="穿越片系列" group-title="輪播專區",穿越片系列
+https://isus.cc/php/huya.php?id=11352907
 https://yg.ygbox.de5.net/huya.php?id=29465892
 https://huyazhibo.de5.net/?id=29465892
 https://huyazhibo.de5.net/?id=26355857
-https://isus.cc/php/huya.php?id=11352907
 #EXTINF:-1 tvg-id="喜劇片系列" tvg-name="喜劇片系列" group-title="輪播專區",喜劇片系列
-https://huyazhibo.de5.net/?id=11602044
 https://live.ottiptv.cc/huya/11602058
+https://huyazhibo.de5.net/?id=11602044
 https://yg.ygbox.de5.net/huya.php?id=11352897
-https://yg.ygbox.de5.net/huya.php?id=11352877
 #EXTINF:-1 tvg-id="熱門片系列" tvg-name="熱門片系列" group-title="輪播專區",熱門片系列
-https://yg.ygbox.de5.net/huya.php?id=23728651
 https://live.ottiptv.cc/huya/880261
 https://huyazhibo.de5.net/?id=880261
+https://yg.ygbox.de5.net/huya.php?id=23728651
 #EXTINF:-1 tvg-id="動作片系列" tvg-name="動作片系列" group-title="輪播專區",動作片系列
-https://yg.ygbox.de5.net/huya.php?id=23863818
 https://live.ottiptv.cc/huya/10871113
 https://huyazhibo.de5.net/?id=10871113
+https://yg.ygbox.de5.net/huya.php?id=23863818
 #EXTINF:-1 tvg-id="劉德華專場" tvg-name="劉德華專場" group-title="輪播專區",劉德華專場
-https://yg.ygbox.de5.net/huya.php?id=11342424
 https://live.ottiptv.cc/huya/11342424
 https://huyazhibo.de5.net/?id=11342424
 https://live.metshop.top/huya/11342424
 http://74.91.26.218:82/live/vlldh.m3u8
+https://yg.ygbox.de5.net/huya.php?id=11342424
 #EXTINF:-1 tvg-id="古天樂系列" tvg-name="古天樂系列" group-title="輪播專區",古天樂系列
-https://yg.ygbox.de5.net/huya.php?id=29982675
 https://live.ottiptv.cc/huya/29982675
 https://huyazhibo.de5.net/?id=29982675
 https://isus.cc/php/huya.php?id=29982675
+https://yg.ygbox.de5.net/huya.php?id=29982675
 #EXTINF:-1 tvg-id="周星馳專場" tvg-name="周星馳專場" group-title="輪播專區",周星馳專場
 http://74.91.26.218:82/live/vlzxc.m3u8
-https://yg.ygbox.de5.net/huya.php?id=11336587
 https://live.ottiptv.cc/huya/11336587
 http://192.151.150.154/live/lbzxc.m3u8
 https://isus.cc/php/huya.php?id=11336587
 http://198.204.228.26/live/lbzxc.m3u8
 http://192.151.150.154/live/hyzxc.m3u8
+https://yg.ygbox.de5.net/huya.php?id=11336587
 #EXTINF:-1 tvg-id="競速專場" tvg-name="競速專場" group-title="輪播專區",競速專場
-https://yg.ygbox.de5.net/huya.php?id=11602051
 https://live.ottiptv.cc/huya/29982635
 https://huyazhibo.de5.net/?id=30145009
+https://yg.ygbox.de5.net/huya.php?id=11602051
 #EXTINF:-1 tvg-id="韓劇系列" tvg-name="韓劇系列" group-title="輪播專區",韓劇系列
-https://yg.ygbox.de5.net/huya.php?id=26355838
 https://huyazhibo.de5.net/?id=23863787
+https://yg.ygbox.de5.net/huya.php?id=26355838
 #EXTINF:-1 tvg-id="戰爭片系列" tvg-name="戰爭片系列" group-title="輪播專區",戰爭片系列
 https://yg.ygbox.de5.net/huya.php?id=20969127
 https://huyazhibo.de5.net/?id=21059618
@@ -428,10 +425,10 @@ https://yg.ygbox.de5.net/huya.php?id=21059581
 https://live.metshop.top/huya/21059581
 http://cfss.cc/cdn/huya/21059581.flv
 #EXTINF:-1 tvg-id="硬漢系列" tvg-name="硬漢系列" group-title="輪播專區",硬漢系列
-https://yg.ygbox.de5.net/huya.php?id=29465873
 https://live.metshop.top/huya/21059588
-https://huyazhibo.de5.net/?id=23864973
 https://isus.cc/php/huya.php?id=21059588
+https://huyazhibo.de5.net/?id=23864973
+https://yg.ygbox.de5.net/huya.php?id=29465873
 #EXTINF:-1 tvg-id="變形記專場" tvg-name="變形記專場" group-title="輪播專區",變形記專場
 https://live.ottiptv.cc/huya/23903164
 https://huyazhibo.de5.net/?id=23903164
