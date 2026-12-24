@@ -1,6 +1,7 @@
 #EXTM3U x-tvg-url="https://material.1989.click/epg.xml.gz"
 #EXTINF
 #EXTINF:-1 tvg-id="ettvnews" tvg-name="東森新聞" group-title="台湾",東森新聞
+p3p://focus169.org:35351/69453268000bccfe103ac2e212d83e91
 http://211.23.95.147:18881/live/51_h265.ts
 http://125.227.210.55:4046/VideoInput/play.ts
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1014.m3u8
@@ -79,8 +80,8 @@ http://50.7.38.210:8072/animalplanet_twn/playlist.m3u8?tid=mc2ccf10825296&ct=117
 http://211.23.95.147:18881/live/22_h265.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2937
 #EXTINF:-1 tvg-id="TLC_twn" tvg-name="TLC" group-title="台湾",TLC
-http://125.227.210.55:4047/VideoInput/play.ts
 http://211.23.95.147:18881/live/21_h265.ts
+http://125.227.210.55:4047/VideoInput/play.ts
 http://50.7.38.210:8072/tlc_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2055
 #EXTINF:-1 tvg-id="ftvhd_taiwan" tvg-name="民视 HD" group-title="台湾",民视 HD
@@ -195,8 +196,8 @@ http://62.210.89.250:24696/?id=0cddc7ee68275b89
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=60&s=5
 http://xsmt.ccwu.cc/xsmt/smt.php?id=550
 #EXTINF:-1 tvg-id="daai2_twn" tvg-name="大爱2台" group-title="台湾",大爱2台
-http://caonima.898757.xyz/l/xNg-nI1rjN-5pOuI5dqrIT2X-awWvAdc_y_kDCPw8--2zTyTjTykuFPk9dnHTNcf/index.m3u8
 http://50.7.38.210:8072/daai2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+http://caonima.898757.xyz/l/xNg-nI1rjN-5pOuI5dqrIT2X-awWvAdc_y_kDCPw8--2zTyTjTykuFPk9dnHTNcf/index.m3u8
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=61&s=5
 http://xsmt.ccwu.cc/xsmt/smt.php?id=508
 #EXTINF:-1 tvg-id="badafirst" tvg-name="八大第一 " group-title="台湾",八大第一
@@ -355,10 +356,11 @@ http://211.23.95.147:18881/live/73_h265.ts
 rtmp://f13h.mine.nu/sat/tv731
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2869
 #EXTINF:-1 tvg-id="dazn2_twn" tvg-name="DAZN 2" group-title="台湾",DAZN 2
-rtmp://f13h.mine.nu/sat/tv741
 http://211.23.95.147:18881/live/74_h265.ts
+rtmp://f13h.mine.nu/sat/tv741
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2870
 #EXTINF:-1 tvg-id="豬哥亮歌廳秀" tvg-name="豬哥亮歌廳秀" group-title="台湾",豬哥亮歌廳秀
+p3p://focus169.org:35351/642d012f00030a3c0925e9a4065b1986
 http://caonima.898757.xyz/l/fKium5i380uGYHBaTCh_d1ql7pjAFQGjI1p2yQIYM2gbnv-bzV6dsSr_sOX_-2-W/index.m3u8
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=26&s=5
 #EXTINF:-1 tvg-id="dongs" tvg-name="東森購物1台" group-title="台湾",東森購物一台
@@ -378,8 +380,6 @@ http://106.107.242.250:5050/4gtv-live049/index.m3u8?token=WvSW48IkY5WNaBmB0SdC65
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1024.m3u8
 http://62.210.89.250:24696/?id=424f87c010ec3e1e
 http://caonima.898757.xyz/l/Nndhskl7GnMSX-9sxyoMDWsdjR4xCLQleEV3xQ0VcVf8r185CwaGBOVe82jmZCKg/index.m3u8
-#EXTINF:-1 tvg-id="CHANNEL [V]" tvg-name="CHANNEL [V]" group-title="台湾",CHANNEL [V]
-mitv://147.135.39.171:9906/6a9992bf0006ad401dd4bcd545347043
 
 #EXTM3U x-tvg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz"
 #EXTINF:-1 tvg-id="穿越片系列" tvg-name="穿越片系列" group-title="輪播專區",穿越片系列
