@@ -44,21 +44,21 @@
         "quickSearch": 1,
         "ext": ""
        },    
-       {
-        "key": "可可影視",
-        "name": "可可影視",
-        "type": 3,
-        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
-        "searchable": 1,
-        "filterable": 1,
-        "quickSearch": 1,
-        "ext": ""
-      },
 		{
         "key": "讚影院",
         "name": "讚影院",
         "type": 3,
         "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E8%9B%8B%E8%9B%8B%E8%B5%9E%E5%BD%B1%E9%99%A2.py",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },
+		{
+        "key": "可可影視",
+        "name": "可可影視",
+        "type": 3,
+        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
         "searchable": 1,
         "filterable": 1,
         "quickSearch": 1,
