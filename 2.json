@@ -25,10 +25,40 @@
         "ext": ""
        },    
        {
-        "key": "猎手APP",
-        "name": "猎手|APP",
-        "type": 4,
-        "api": "http://192.129.140.23:5757/api/猎手APP?do=py&pwd=dzyyds",
+        "key": "可可影視",
+        "name": "可可影視",
+        "type": 3,
+        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+      },
+		{
+        "key": "幕启星河",
+        "name": "幕启星河",
+        "type": 3,
+        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E5%B9%95%E5%90%AF%E6%98%9F%E6%B2%B3.py",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+      },
+		{
+        "key": "泥巴影院",
+        "name": "泥巴影院",
+        "type": 3,
+        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E6%B3%A5%E5%B7%B4%E5%BD%B1%E9%99%A2.py",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+      },
+		{
+        "key": "雪糕TV",
+        "name": "雪糕_TV",
+        "type": 3,
+        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E9%9B%AA%E7%B3%95TV.py",
         "searchable": 1,
         "filterable": 1,
         "quickSearch": 1,
