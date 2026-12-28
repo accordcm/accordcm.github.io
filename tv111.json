@@ -137,23 +137,20 @@ http://caonima.898757.xyz/l/NJMyGS1MgpmDcy2Suz5jvgu0bEpqeAXFFxt2mJpgKQhPEtNQZwSR
 #EXTINF:-1 tvg-id="tvbs" tvg-name="TVBS HD" group-title="台湾",TVBS HD
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1254.m3u8
 http://211.23.95.147:18881/live/56_h265.ts
-http://xsmt.ccwu.cc/xsmt/smt.php?id=735
 http://125.227.210.55:3048/VideoInput/play.ts
-http://106.107.242.250:5050/4gtv-4gtv073/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
+http://xsmt.ccwu.cc/xsmt/smt.php?id=735
 #EXTINF:-1 tvg-id="tvbs" tvg-name="TVBS歡樂台" group-title="台湾",TVBS歡樂台
 http://211.23.95.147:18881/live/42_h265.ts
 http://125.227.210.55:3047/VideoInput/play.ts
 http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1018.m3u8
 #EXTINF:-1 tvg-id="TVBS精彩台" tvg-name="TVBS精彩台"  group-title="台湾",TVBS精彩台
-http://194.147.100.152/jsy/p3.php/?id=gEuK_C-54Lsc-hk8a4bXZA&uid=l1.-h98r6n1XwuDpKenTFL37d9C9VhqErlsfU77jKLq8u8Bwx8Eqn8
 http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
 http://106.107.242.250:5050/4gtv-4gtv067/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="ctient" tvg-name="中天娛樂" group-title="台湾",中天娛樂
 http://211.23.95.147:18881/live/39_h265.ts
 http://50.7.38.210:8072/ctient/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://125.227.210.55:3044/VideoInput/play.ts
-http://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1023.m3u8
 http://xsmt.ccwu.cc/xsmt/smt.php?id=529
 #EXTINF:-1 tvg-id="ctizhonghe" tvg-name="中天综合 " group-title="台湾",中天综合
@@ -191,15 +188,12 @@ http://125.227.210.55:3024/VideoInput/play.ts
 http://211.72.174.95:8116/0.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=530
 #EXTINF:-1 tvg-id="daai_twn" tvg-name="大爱1台" group-title="台湾",大爱1台
-http://211.23.95.147:18881/live/dtv23_h265.ts
 http://50.7.38.210:8072/daai_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-http://caonima.898757.xyz/l/5a-A8KRrPA0cV5ibObhiP5C_L8Ergm4XF5D-I1KfS-miABWhT2c3GM5jlSk_hMKm/index.m3u8
+http://211.23.95.147:18881/live/dtv23_h265.ts
 http://62.210.89.250:24696/?id=0cddc7ee68275b89
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=60&s=5
 http://xsmt.ccwu.cc/xsmt/smt.php?id=550
 #EXTINF:-1 tvg-id="daai2_twn" tvg-name="大爱2台" group-title="台湾",大爱2台
 http://50.7.38.210:8072/daai2_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
-http://caonima.898757.xyz/l/gGhKQNF-_NBI01iRStuOYE1QyiePnAbX-tfZjn88Hn1L6_zIKuZdiQYrDWDN1gIp/index.m3u8
 http://xsmt.ccwu.cc/xsmt/smt.php?id=508
 #EXTINF:-1 tvg-id="badafirst" tvg-name="八大第一 " group-title="台湾",八大第一
 http://211.23.95.147:18881/live/27_h265.ts
@@ -213,12 +207,10 @@ mitv://135.148.104.228:19806/d38a413855f3449b8891e4f8e259ebe2
 http://70.39.201.210/gatt/?id=gat%3A%3Agtv-metro
 http://xsmt.ccwu.cc/xsmt/smt.php?id=754
 #EXTINF:-1 tvg-id="badazhonghe" tvg-name="八大綜藝台 " group-title="台湾",八大綜藝
-http://70.39.201.210/gatt/?id=gat%3A%3Agtv-reality
 http://caonima.898757.xyz/l/0WSlxM9zuxmo7jQ-t4Y7Nz0p1Uhv2OwTVSQDYpy2vaL9Hf88brfJvZYJSrNFUU6I/index.m3u8
 http://106.107.242.250:5050/4gtv-4gtv039/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="八大娛樂台" tvg-name="八大娛樂台"  group-title="台湾",八大娛樂
 mitv://147.135.39.171:9906/69761bda00023c029386316315e17e92
-http://70.39.201.210/gatt/?id=gat%3A%3Agtv-yule
 http://50.7.38.210:8072/badaentertain/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 #EXTINF:-1 tvg-id="hbohd_twn" tvg-name="HBO_HD" group-title="台湾",HBO_HD
 http://211.23.95.147:18881/live/65_h265.ts
