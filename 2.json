@@ -5,15 +5,13 @@
     "sites": [
      
         {
-         "key": "55影視",
-         "name": "55|影視",
-         "type": 4,
-         "api": "http://192.129.140.23:5757/api/55影视?pwd=dzyyds",
-         "searchable": 2,
-          "filterable": 0,
+         "key": "凡客TV",
+         "name": "凡客_TV",
+         "type": 3,
+         "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E5%87%A1%E5%AE%A2TV.py",
+         "searchable": 1,
+          "filterable": 1,
           "quickSearch": 1,
-          "title": "55影视",
-          "lang": "ds",
           "ext": ""
         },	
         {
