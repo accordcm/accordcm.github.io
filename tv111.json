@@ -54,7 +54,7 @@ http://50.7.38.210:8072/ctinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&
 http://106.107.242.250:5050/4gtv-live409/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="one_taiwan" tvg-name="壹电视新闻" group-title="台湾",壹电视新闻
 http://211.23.95.147:18881/live/49_h265.ts
-http://hrtv.118138.xyz/hr/5aO555S16KeG.m3u8
+tvbus://4TyquPihFBKyn1ZgdQC15tqKetXjEJbwmBXvBcj5KuZxUMdB8a
 http://caonima.898757.xyz/l/kWR6H9T-N44_hNh38l0KEP1WBAHw-pKyOMubSd3ewoqaoinEg-2eCGuKHh_neDBq/play
 http://211.23.95.147:18881/live/104_h265.ts
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1242.m3u8
@@ -65,11 +65,12 @@ http://211.23.95.147:18881/live/54_h265.ts
 #EXTINF:-1 tvg-id="huanyuxinwen_twn" tvg-name="寰宇新聞台" group-title="台湾",寰宇新聞台
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1222.m3u8
 http://50.7.38.210:8072/huanyuxinwen_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+tvbus://4r24DWTpb3cXxw6AfpM4AXjEYHkdeN3fbW6Hr3T5BXUmmCjeVa
+tvbus://4N1jjWcvwRYZqiNk2eNKkDTbNvMYdDJxHdon1N9WNstyXSd9RK
 http://caonima.898757.xyz/l/wMjf2JuDXbCtoAIfb_pxtFeyIt-_hEzuLFHv5JIsTC0JgFY461iVmLHXOVyzKpaF/index.m3u8
 http://xsmt.ccwu.cc/xsmt/smt.php?id=2501
 #EXTINF:-1 tvg-id="huanyuxinwen_twn" tvg-name="寰宇新聞台灣台" group-title="台湾",寰宇新聞台灣台
-http://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
-http://caonima.898757.xyz/l/_XQh5tbcBFhqZRZDC-1DEp9085p7SrIIrVdy9eaKetlgsTTdmIX4_dimXkA-QRx8/index.m3u8
+tvbus://3wqQijrASptVigzibcjQBTE6wPFeA8vbYxazKCotY5tsDZC9Mw
 #EXTINF:-1 tvg-id="discoverych_twn" tvg-name="discovery" group-title="台湾",discovery
 http://211.23.95.147:18881/live/19_h265.ts
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1002.m3u8
