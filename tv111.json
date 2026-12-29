@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="https://material.1989.click/epg.xml.gz"
 #EXTINF
 #EXTINF:-1 tvg-id="ettvnews" tvg-name="東森新聞" group-title="台湾",東森新聞
-P2p://135.148.104.228:19806/7182b789599844b68db650d0795f8fd4
 http://211.23.95.147:18881/live/51_h265.ts
 http://125.227.210.55:4046/VideoInput/play.ts
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1014.m3u8
 https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+P2p://135.148.104.228:19806/7182b789599844b68db650d0795f8fd4
 http://xsmt.ccwu.cc/xsmt/smt.php?id=544
 #EXTINF:-1 tvg-id="tvbs_n" tvg-name="TVBS新聞台" group-title="台湾",TVBS新聞台
 http://125.227.210.55:1036/VideoInput/play.ts
@@ -20,7 +20,6 @@ http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003
 http://xsmt.ccwu.cc/xsmt/smt.php?id=575
 rtmp://f13h.mine.nu/sat/tv581
 #EXTINF:-1 tvg-id="ettvcaijing_twn" tvg-name="東森財經新聞" group-title="台湾",東森財經新聞
-P2p://135.148.104.228:19806/f590d8c6f1b145afa1c22297910776ff
 http://211.23.95.147:18881/live/57_h265.ts
 http://125.227.210.55:4051/VideoInput/play.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=761
@@ -55,7 +54,6 @@ http://173.208.234.146/live/ctinews.m3u8
 http://50.7.38.210:8072/ctinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://106.107.242.250:5050/4gtv-live409/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="one_taiwan" tvg-name="壹电视新闻" group-title="台湾",壹电视新闻
-P2p://135.148.104.228:19806/c7e1ed942e9b480da5f8b9aa72b368dc
 http://211.23.95.147:18881/live/49_h265.ts
 http://caonima.898757.xyz/l/kWR6H9T-N44_hNh38l0KEP1WBAHw-pKyOMubSd3ewoqaoinEg-2eCGuKHh_neDBq/play
 http://211.23.95.147:18881/live/104_h265.ts
@@ -372,7 +370,7 @@ http://106.107.242.250:5050/4gtv-live049/index.m3u8?token=WvSW48IkY5WNaBmB0SdC65
 #EXTINF:-1 tvg-id="韓國娛樂台KMTV" tvg-name="韓國娛樂台KMTV" group-title="台湾",韓國娛樂台
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1024.m3u8
 http://62.210.89.250:24696/?id=424f87c010ec3e1e
-http://caonima.898757.xyz/l/Nndhskl7GnMSX-9sxyoMDWsdjR4xCLQleEV3xQ0VcVf8r185CwaGBOVe82jmZCKg/index.m3u8
+P2p://135.148.104.228:19806/04e37d544fc14c75b64ed5cdba37c862
 
 #EXTM3U x-tvg-url="https://gitee.com/gsls200808/xmltvepg/raw/master/e9.xml.gz"
 #EXTINF:-1 tvg-id="穿越片系列" tvg-name="穿越片系列" group-title="輪播專區",穿越片系列
