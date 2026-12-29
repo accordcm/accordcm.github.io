@@ -1,6 +1,7 @@
 #EXTM3U x-tvg-url="https://material.1989.click/epg.xml.gz"
 #EXTINF
 #EXTINF:-1 tvg-id="ettvnews" tvg-name="東森新聞" group-title="台湾",東森新聞
+P2p://135.148.104.228:19806/7182b789599844b68db650d0795f8fd4
 http://211.23.95.147:18881/live/51_h265.ts
 http://125.227.210.55:4046/VideoInput/play.ts
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1014.m3u8
@@ -19,6 +20,7 @@ http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003
 http://xsmt.ccwu.cc/xsmt/smt.php?id=575
 rtmp://f13h.mine.nu/sat/tv581
 #EXTINF:-1 tvg-id="ettvcaijing_twn" tvg-name="東森財經新聞" group-title="台湾",東森財經新聞
+P2p://135.148.104.228:19806/f590d8c6f1b145afa1c22297910776ff
 http://211.23.95.147:18881/live/57_h265.ts
 http://125.227.210.55:4051/VideoInput/play.ts
 http://xsmt.ccwu.cc/xsmt/smt.php?id=761
@@ -53,6 +55,7 @@ http://173.208.234.146/live/ctinews.m3u8
 http://50.7.38.210:8072/ctinews/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 http://106.107.242.250:5050/4gtv-live409/index.m3u8?token=WvSW48IkY5WNaBmB0SdC653THFMZi2rHGKG1Vz7YTkvvQ9oPk9MRMkz6H53VcXe3
 #EXTINF:-1 tvg-id="one_taiwan" tvg-name="壹电视新闻" group-title="台湾",壹电视新闻
+P2p://135.148.104.228:19806/c7e1ed942e9b480da5f8b9aa72b368dc
 http://211.23.95.147:18881/live/49_h265.ts
 http://caonima.898757.xyz/l/kWR6H9T-N44_hNh38l0KEP1WBAHw-pKyOMubSd3ewoqaoinEg-2eCGuKHh_neDBq/play
 http://211.23.95.147:18881/live/104_h265.ts
