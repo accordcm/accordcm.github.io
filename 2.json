@@ -54,6 +54,16 @@
         "quickSearch": 1,
         "ext": ""
        },    
+		{
+        "key": "韩剧TV",
+        "name": "韩剧TV",
+        "type": 3,
+        "api": "https://py.fcapp.indevs.in/up/py/%E9%9F%A9%E5%89%A7TV-v1.py",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },    
 		 {
         "key": "看看TV",
         "name": "看看TV",
@@ -98,15 +108,6 @@
 			"searchable": 1,
 			"changeable": 1
 		},
-		 {
-          "key": "TV_v1",
-          "name": "韩剧TV",
-          "type": 3,
-          "api": "https://py.fcapp.indevs.in/up/py/%E9%9F%A9%E5%89%A7TV-v1.py",
-          "searchable": 1,
-          "quickSearch": 1,
-          "filterable": 1
-       }
 	   {
           "key": "feifan",
           "name": "非凡资源",
