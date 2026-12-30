@@ -36,7 +36,7 @@
        },    
 		{
         "key": "泥巴影院",
-        "name": "玩泥巴影院",
+        "name": "泥巴影院",
         "type": 3,
         "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E6%B3%A5%E5%B7%B4%E5%BD%B1%E9%99%A2.py",
         "searchable": 1,
@@ -66,7 +66,7 @@
        },
 		{
         "key": "可可影視",
-        "name": "可不可影視",
+        "name": "可可影視",
         "type": 3,
         "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
         "searchable": 1,
@@ -417,7 +417,7 @@
             }
         }
     ],
-   "notice": "🐉  2027 不要再追劇了！ 🐉",
+ //  "notice": "🐉  2027 不要再追劇了！ 🐉",
     "rules": [
         {
             "name": "农民",
