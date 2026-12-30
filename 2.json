@@ -6,7 +6,7 @@
      
 		{
          "key": "凡客影院",
-         "name": "凡客影院",
+         "name": "加減看影院",
          "type": 3,
          "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E5%87%A1%E5%AE%A2TV.py",
          "searchable": 1,
@@ -25,8 +25,18 @@
         "ext": ""
        },
 		{
+        "key": "韓劇TV",
+        "name": "韓劇TV",
+        "type": 3,
+        "api": "https://py.fcapp.indevs.in/up/py/%E9%9F%A9%E5%89%A7TV-v1.py",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },    
+		{
         "key": "泥巴影院",
-        "name": "泥巴影院",
+        "name": "玩泥巴影院",
         "type": 3,
         "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E6%B3%A5%E5%B7%B4%E5%BD%B1%E9%99%A2.py",
         "searchable": 1,
@@ -45,28 +55,8 @@
         "ext": ""
        },  
 		 {
-        "key": "MP4電影",
-        "name": "MP4電影",
-        "type": 3,
-        "api": "https://www.skymp4.com",
-        "searchable": 1,
-        "filterable": 1,
-        "quickSearch": 1,
-        "ext": ""
-       },    
-		{
-        "key": "韩剧TV",
-        "name": "韩剧TV",
-        "type": 3,
-        "api": "https://py.fcapp.indevs.in/up/py/%E9%9F%A9%E5%89%A7TV-v1.py",
-        "searchable": 1,
-        "filterable": 1,
-        "quickSearch": 1,
-        "ext": ""
-       },    
-		 {
         "key": "看看TV",
-        "name": "看看TV",
+        "name": "看漲停TV",
         "type": 3,
         "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E7%9C%8B%E7%9C%8B%E9%B8%AD.py",
         "searchable": 1,
@@ -76,7 +66,7 @@
        },
 		{
         "key": "可可影視",
-        "name": "可可影視",
+        "name": "可不可影視",
         "type": 3,
         "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
         "searchable": 1,
@@ -427,7 +417,7 @@
             }
         }
     ],
- //   "notice": "🐉  不要再追劇了！ 🐉",
+   "notice": "🐉  2027 不要再追劇了！ 🐉",
     "rules": [
         {
             "name": "农民",
