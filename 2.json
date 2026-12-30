@@ -4,16 +4,6 @@
   //"logo": "https://img.cdn1.vip/i/69f63df12c7b3_1777745393.gif",
     "sites": [
      
-        {
-        "key": "看看TV",
-        "name": "看看TV",
-        "type": 3,
-        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E7%9C%8B%E7%9C%8B%E9%B8%AD.py",
-        "searchable": 1,
-        "filterable": 1,
-        "quickSearch": 1,
-        "ext": ""
-       },
 		{
          "key": "凡客影院",
          "name": "凡客影院",
@@ -24,6 +14,16 @@
           "quickSearch": 1,
           "ext": ""
         },	
+		{
+        "key": "讚影院",
+        "name": "讚影院",
+        "type": 3,
+        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E8%9B%8B%E8%9B%8B%E8%B5%9E%E5%BD%B1%E9%99%A2.py",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
+       },
 		{
         "key": "泥巴影院",
         "name": "泥巴影院",
@@ -44,11 +44,11 @@
         "quickSearch": 1,
         "ext": ""
        },    
-		{
-        "key": "讚影院",
-        "name": "讚影院",
+		 {
+        "key": "看看TV",
+        "name": "看看TV",
         "type": 3,
-        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E8%9B%8B%E8%9B%8B%E8%B5%9E%E5%BD%B1%E9%99%A2.py",
+        "api": "https://okguu.pengli08211.workers.dev/jku88/tvbox/%5B%E8%BF%BD%E5%89%A7%5D%E7%9C%8B%E7%9C%8B%E9%B8%AD.py",
         "searchable": 1,
         "filterable": 1,
         "quickSearch": 1,
