@@ -43,6 +43,16 @@
         "filterable": 1,
         "quickSearch": 1,
         "ext": ""
+       },  
+		 {
+        "key": "MP4電影",
+        "name": "MP4電影",
+        "type": 3,
+        "api": "https://www.skymp4.com",
+        "searchable": 1,
+        "filterable": 1,
+        "quickSearch": 1,
+        "ext": ""
        },    
 		 {
         "key": "看看TV",
@@ -88,6 +98,15 @@
 			"searchable": 1,
 			"changeable": 1
 		},
+		 {
+          "key": "TV_v1",
+          "name": "韩剧TV",
+          "type": 3,
+          "api": "https://py.fcapp.indevs.in/up/py/%E9%9F%A9%E5%89%A7TV-v1.py",
+          "searchable": 1,
+          "quickSearch": 1,
+          "filterable": 1
+       }
 	   {
           "key": "feifan",
           "name": "非凡资源",
